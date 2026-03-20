@@ -1,0 +1,75 @@
+# Virtual Environment
+mlops_env/
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Airflow
+airflow_home/
+airflow.db
+airflow_webserver.pid
+logs/
+airflow-webserver.err
+airflow-webserver.log
+airflow-scheduler.err
+airflow-scheduler.log
+
+# MLflow
+mlruns/
+.mlflow/
+*.db
+
+# Data files (raw dataset - keep processed if needed)
+data/Titanic-Dataset.csv
+data/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.log
+
+# Credentials and secrets
+*credentials*
+*secrets*
+*.key
+*.pem
+
+# Temporary files
+*.tmp
+*.temp
+.temp/
