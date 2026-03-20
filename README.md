@@ -1,8 +1,6 @@
 # MLOps Pipeline: Apache Airflow + MLflow
 ### Titanic Survival Prediction — End-to-End Machine Learning Pipeline
-
-**Student ID:** i221945  
-**Assignment:** MLOps Pipeline with Airflow DAG and MLflow Experiment Tracking  
+ 
 **Dataset:** [Titanic Dataset — Kaggle](https://www.kaggle.com/datasets/yasserh/titanic-dataset/data)
 
 ---
